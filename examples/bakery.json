@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "name": "Hypothetical bakery batch",
+  "kind": "hypothetical",
+  "period": "One illustrative selling day",
+  "currency": "USD",
+  "price_basis": "Illustrative USD; no observed price year or inflation calibration",
+  "provenance": {
+    "label": "Original arithmetic example",
+    "notes": "All prices, demand weights, mass and emissions factors are hypothetical. Weights are chosen scenarios, not observed frequencies. Production factor is per ordered unit; disposal factor per discarded unit.",
+    "source_urls": [],
+    "retrieved_at": null
+  },
+  "assumptions": {
+    "selling_price": "5.00",
+    "purchase_cost": "2.00",
+    "disposal_cost": "0.50",
+    "unit_mass_kg": "0.30",
+    "production_kg_co2e_per_unit": "1.00",
+    "disposal_kg_co2e_per_unit": "0.10"
+  },
+  "demand_cases": [
+    {
+      "label": "Lower demand",
+      "demand_units": 2,
+      "weight": 1
+    },
+    {
+      "label": "Higher demand",
+      "demand_units": 4,
+      "weight": 2
+    }
+  ],
+  "order_quantities": [
+    0,
+    2,
+    3,
+    4,
+    5
+  ]
+}
