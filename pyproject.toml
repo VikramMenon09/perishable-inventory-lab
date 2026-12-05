@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perishable-inventory-lab"
+version = "0.1.0"
+description = "Reproducible one-period inventory, waste and emissions scenarios."
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Vikram Menon"}]
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+perishable-inventory = "perishable_inventory_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["perishable_inventory_lab*"]
